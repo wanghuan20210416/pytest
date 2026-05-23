@@ -1,0 +1,13 @@
+[pytest]
+# 测试用例路径
+testpaths = testcases
+# 测试用例文件匹配规则
+python_files = test_*.py
+# 测试用例类匹配规则
+python_classes = Test*
+# 测试用例方法匹配规则
+python_functions = test_*
+# 命令行参数
+addopts = -v -s --alluredir=./allure-results --clean-alluredir
+# 编码格式
+env = PYTHONIOENCODING=utf-8

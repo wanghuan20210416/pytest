@@ -1,0 +1,47 @@
+{
+  "base_url": "https://httpbin.org",
+  "common_headers": {
+    "Content-Type": "application/json",
+    "User-Agent": "Pytest-API-Test/1.0",
+    "Authorization": "Bearer test-token-123456"
+  },
+  "post_api_cases": {
+    "normal_post": {
+      "url": "/post",
+      "headers": {},
+      "json_body": {
+        "username": "test_pytest",
+        "age": 25,
+        "hobbies": ["coding", "testing"],
+        "is_vip": false
+      },
+      "expected": {
+        "status_code": 200,
+        "expected_username": "test_pytest",
+        "expected_age_type": "int"
+      }
+    },
+    "empty_body_post": {
+      "url": "/post",
+      "headers": {},
+      "json_body": {},
+      "expected": {
+        "status_code": 200,
+        "expected_json": {}
+      }
+    },
+    "custom_header_post": {
+      "url": "/post",
+      "headers": {
+        "X-Custom-Header": "test-custom-value"
+      },
+      "json_body": {
+        "key": "custom_value"
+      },
+      "expected": {
+        "status_code": 200,
+        "expected_custom_header": "test-custom-value"
+      }
+    }
+  }
+}

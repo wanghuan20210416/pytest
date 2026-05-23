@@ -1,0 +1,32 @@
+{
+  "add_user_success": [
+    {
+      "username": "test_user_001",
+      "nickname": "测试用户1",
+      "phone": "13800138001",
+      "email": "test1@test.com",
+      "roleId": 2,
+      "status": 1
+    }
+  ],
+  "add_user_fail": [
+    {
+      "username": "",
+      "nickname": "用户名为空",
+      "phone": "13800138002",
+      "email": "test2@test.com",
+      "roleId": 2,
+      "status": 1,
+      "desc": "用户名为空，新增失败"
+    },
+    {
+      "username": "test_user_002",
+      "nickname": "手机号格式错误",
+      "phone": "123456",
+      "email": "test3@test.com",
+      "roleId": 2,
+      "status": 1,
+      "desc": "手机号格式错误，新增失败"
+    }
+  ]
+}
