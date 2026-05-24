@@ -74,6 +74,6 @@ def test_empty_body_post():
     case_data = TEST_DATA["post_api_cases"]["empty_body_post"]
     url = f"{TEST_DATA['base_url']}{case_data['url']}"
     headers = {**TEST_DATA["common_headers"], **case_data["headers"]}
-    
+
     response = requests.post(url=url, headers=headers, json=case_data["json_body"])
     assert response.json()["json"] == case_data["expected"]["expected_json"]
