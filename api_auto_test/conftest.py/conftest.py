@@ -23,3 +23,12 @@ def get_token():
     print(f"\n获取全局token成功：{token}")
     yield
     print("\n所有测试用例执行完毕，清除token")
+
+
+
+
+@pytest.fixture(scope="session")
+def setup_env():
+    print("环境初始化")
+    yield
+    print("测试结束清理")
